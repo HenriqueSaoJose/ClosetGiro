@@ -4,13 +4,13 @@ import { Themes } from "../../global/themes";
 export const style = StyleSheet.create({ 
     container:{
         flex:1,
-        backgroundColor: Themes.Colors.backgroundcolor,        
+        backgroundColor: Themes.Colors.bkgColor,        
         alignItems:'center',
     },
     header:{
         width:'100%',
         height:Dimensions.get('window').height/10,
-        backgroundColor:Themes.Colors.backgroundcolor,
+        backgroundColor:Themes.Colors.bkgColor,
         flexDirection:'row',
         alignItems:'center',
         justifyContent:'space-between',
@@ -19,22 +19,8 @@ export const style = StyleSheet.create({
     boxList:{
         flex:1,
         width:'100%',
-        //backgroundColor:'red'
+        padding:20,
     },    
-    titleFrame:{
-        height:46,
-        borderWidth:2,
-        backgroundColor:Themes.Colors.buttoncolor,
-        borderColor:Themes.Colors.primary,
-        borderRadius:10,
-        paddingHorizontal:12,
-        justifyContent:'center',
-    },
-    greeting:{
-        fontSize:20,
-        color:Themes.Colors.TitleColor,
-        fontFamily:Themes.Fonts.fntTitle
-    },
     button:{
         height:46,
         minWidth:46,
@@ -63,7 +49,19 @@ export const style = StyleSheet.create({
       borderWidth: 2,
       borderColor: "transparent",
       fontSize: 18,
-    },        
+    },
+    actionsRow: {
+        width: '100%',
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        gap: 12,
+        marginTop: 16,
+    },
+    actionButton: {
+        flex: 1,
+        width: undefined,
+    },
     boxInput:{
         width:'80%'
     },

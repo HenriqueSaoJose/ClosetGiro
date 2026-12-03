@@ -1,0 +1,286 @@
+import { StyleSheet } from "react-native";
+import { Themes } from "../../global/themes";
+
+export const style = StyleSheet.create({
+	container: {
+		flex: 1,
+		backgroundColor: Themes.Colors.bkgColor,
+		paddingTop: 56,
+	},
+	scrollView: {
+		flex: 1,
+		width: "100%",
+	},
+	header: {
+		width: "100%",
+		flexDirection: "row",
+		alignItems: "flex-start",
+		justifyContent: "space-between",
+		paddingHorizontal: 20,
+		gap: 16,
+	},
+	headerCompact: {
+		flexDirection: "column",
+		alignItems: "stretch",
+	},
+	headerTextBox: {
+		flex: 1,
+		gap: 8,
+	},
+	subtitle: {
+		fontSize: 15,
+		lineHeight: 22,
+		color: Themes.Colors.txtColor,
+		paddingLeft: 4,
+	},
+	subtitleCompact: {
+		paddingLeft: 0,
+	},
+	headerBackButtonCompact: {
+		alignSelf: "flex-start",
+	},
+	content: {
+		flexGrow: 1,
+		padding: 20,
+		paddingBottom: 120,
+		gap: 20,
+		width: "100%",
+		maxWidth: 1040,
+		alignSelf: "center",
+	},
+	contentCompact: {
+		paddingHorizontal: 14,
+	},
+	formCard: {
+		backgroundColor: Themes.Colors.bgScreen,
+		borderRadius: 24,
+		paddingHorizontal: 18,
+		paddingVertical: 22,
+		shadowColor: "#000",
+		shadowOffset: {
+			width: 0,
+			height: 3,
+		},
+		shadowOpacity: 0.12,
+		shadowRadius: 8,
+		elevation: 4,
+	},
+	sectionHeader: {
+		flexDirection: "row",
+		alignItems: "center",
+		gap: 10,
+		marginBottom: 8,
+	},
+	sectionIcon: {
+		color: Themes.Colors.buttoncolor,
+	},
+	sectionTitle: {
+		fontSize: 24,
+		color: Themes.Colors.txtColor,
+		fontFamily: Themes.Fonts.fntTitle,
+	},
+	editingBanner: {
+		marginTop: 12,
+		marginBottom: 4,
+		padding: 14,
+		borderRadius: 16,
+		backgroundColor: "#f7e7ef",
+		flexDirection: "row",
+		justifyContent: "space-between",
+		alignItems: "center",
+		gap: 12,
+	},
+	editingBannerCompact: {
+		flexDirection: "column",
+		alignItems: "flex-start",
+	},
+	editingBannerText: {
+		flex: 1,
+		fontSize: 14,
+		color: Themes.Colors.txtColor,
+	},
+	editingBannerAction: {
+		fontSize: 14,
+		fontWeight: "700",
+		color: Themes.Colors.buttoncolor,
+	},
+	tipCard: {
+		borderRadius: 20,
+		padding: 18,
+		backgroundColor: Themes.Colors.blueLight,
+	},
+	tipTitle: {
+		fontSize: 18,
+		fontWeight: "700",
+		color: Themes.Colors.txtColor,
+		marginBottom: 8,
+	},
+	tipText: {
+		fontSize: 14,
+		lineHeight: 21,
+		color: Themes.Colors.txtColor,
+	},
+	actionsRow: {
+		flexDirection: "row",
+		justifyContent: "space-between",
+		gap: 12,
+	},
+	actionsRowCompact: {
+		flexDirection: "column",
+	},
+	primaryButton: {
+		flex: 1,
+		width: "auto",
+		backgroundColor: Themes.Colors.buttoncolor,
+	},
+	secondaryButton: {
+		flex: 1,
+		width: "auto",
+		backgroundColor: Themes.Colors.gray,
+	},
+	stackedActionButton: {
+		width: "100%",
+	},
+	listCard: {
+		backgroundColor: Themes.Colors.bgScreen,
+		borderRadius: 24,
+		paddingHorizontal: 18,
+		paddingVertical: 22,
+		gap: 14,
+	},
+	searchLabel: {
+		fontSize: 16,
+		fontWeight: "600",
+		color: Themes.Colors.txtColor,
+	},
+	searchBox: {
+		flexDirection: "row",
+		alignItems: "center",
+		gap: 10,
+		borderWidth: 1,
+		borderColor: Themes.Colors.bdColor,
+		borderRadius: 18,
+		backgroundColor: "#ffffff",
+		paddingHorizontal: 14,
+		height: 52,
+	},
+	searchInput: {
+		flex: 1,
+		height: "100%",
+		color: Themes.Colors.txtColor,
+	},
+	helperText: {
+		fontSize: 13,
+		lineHeight: 19,
+		color: Themes.Colors.gray,
+	},
+	successText: {
+		fontSize: 14,
+		fontWeight: "600",
+		color: "#1f7a3d",
+	},
+	errorText: {
+		fontSize: 14,
+		fontWeight: "600",
+		color: Themes.Colors.red,
+	},
+	emptyState: {
+		paddingVertical: 18,
+		alignItems: "center",
+		justifyContent: "center",
+		gap: 10,
+	},
+	emptyStateTitle: {
+		fontSize: 18,
+		fontWeight: "700",
+		color: Themes.Colors.txtColor,
+	},
+	emptyStateText: {
+		fontSize: 14,
+		lineHeight: 20,
+		textAlign: "center",
+		color: Themes.Colors.gray,
+	},
+	clientCard: {
+		padding: 16,
+		borderRadius: 18,
+		backgroundColor: "#ffffff",
+		borderWidth: 1,
+		borderColor: "#ebe6e6",
+		gap: 8,
+	},
+	clientHeader: {
+		flexDirection: "row",
+		justifyContent: "space-between",
+		alignItems: "flex-start",
+		gap: 12,
+	},
+	clientHeaderCompact: {
+		flexDirection: "column",
+	},
+	clientIdentity: {
+		flex: 1,
+		gap: 2,
+		minWidth: 0,
+	},
+	clientName: {
+		fontSize: 18,
+		fontWeight: "700",
+		color: Themes.Colors.txtColor,
+		flexShrink: 1,
+	},
+	clientPhone: {
+		fontSize: 14,
+		color: Themes.Colors.gray,
+		flexShrink: 1,
+	},
+	clientActions: {
+		flexDirection: "row",
+		gap: 8,
+		flexWrap: "wrap",
+		maxWidth: "100%",
+	},
+	clientActionsCompact: {
+		width: "100%",
+	},
+	inlineActionButton: {
+		minWidth: 98,
+		height: 40,
+		paddingHorizontal: 12,
+		borderRadius: 999,
+		flexDirection: "row",
+		alignItems: "center",
+		justifyContent: "center",
+		gap: 6,
+		backgroundColor: Themes.Colors.btColor,
+	},
+	inlineActionButtonCompact: {
+		flex: 1,
+		minWidth: 0,
+	},
+	deleteInlineActionButton: {
+		minWidth: 98,
+		height: 40,
+		paddingHorizontal: 12,
+		borderRadius: 999,
+		flexDirection: "row",
+		alignItems: "center",
+		justifyContent: "center",
+		gap: 6,
+		backgroundColor: Themes.Colors.red,
+	},
+	inlineActionText: {
+		fontSize: 14,
+		fontWeight: "700",
+		color: Themes.Colors.titColor,
+	},
+	clientInfo: {
+		fontSize: 14,
+		lineHeight: 20,
+		color: Themes.Colors.txtColor,
+	},
+	clientMeta: {
+		fontSize: 12,
+		color: Themes.Colors.gray,
+	},
+});

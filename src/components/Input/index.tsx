@@ -61,7 +61,7 @@ export const Input = forwardRef((props: Props, ref: LegacyRef<TextInput> | null)
                 />
                 {IconRigth && iconRightName && (
                     <TouchableOpacity onPress={onIconRigthPress} style={style.button}>
-                        <IconRigth name={iconRightName as any} size={20} color={Themas.Colors.gray} style={style.icon} />
+                        <IconRigth name={iconRightName as any} size={20} color={Themes.Colors.gray} style={style.icon} />
                     </TouchableOpacity>
                 )}
             </View>

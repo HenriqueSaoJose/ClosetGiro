@@ -4,6 +4,7 @@ import Main from '../pages/main';
 import AddItem from '../pages/additem';
 import SacolaPull from '../pages/sacolapull';
 import SacolaPush from '../pages/sacolapush';
+import Cliente from '../pages/cliente';
 
 export default function Routes (){
 
@@ -31,6 +32,10 @@ export default function Routes (){
                 name="AddItem"
                 component={AddItem}
             />          
+            <Stack.Screen
+                name="Cliente"
+                component={Cliente}
+            />
 
         </Stack.Navigator>
 

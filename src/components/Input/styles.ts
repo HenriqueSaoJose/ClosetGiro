@@ -18,7 +18,9 @@ export const style = StyleSheet.create ({
     titleInput:{
         marginLeft:5,
         marginTop:20,
-        color: Themes.Colors.gray,
+        color: Themes.Colors.txtColor,
+        fontSize:18,
+//        fontWeight:'bold',     
     },
     input:{
         width:'100%',
